@@ -15,21 +15,61 @@
 
 This repository contains laboratory assignments, practical implementations, explanations, and experiment results for **Applied Probability Theory Lab (CS22008)**, part of the Semester IV B.Tech. CSE curriculum at NIT Silchar.
 
-**Repository focus:** Computational experiments, probability models, random variables, distributions, and statistical interpretation.
+**Repository focus:** Using R for data handling, visualization, probability distributions, statistical simulation, hypothesis testing, and regression.
 
-**Primary tools/language:** Python / MATLAB (as specified by each assignment)
+**L–T–P–C:** `0-0-3-1.5`
 
-## Topics covered
+**Primary tools/language:** R programming language
 
-The exact experiments will be added as the official lab sheets and instructions are received. The following is a subject-level guide, not a claim that every topic has already been assigned.
 
-- Probability rules and conditional probability
-- Random variables and expectation
-- Discrete and continuous distributions
-- Joint distributions and independence
-- Sampling and simulation
-- Estimation and statistical analysis
-- Plots and interpretation of experimental results
+## Official syllabus
+
+**Course:** Applied Probability Theory Laboratory  
+**Programme:** B.Tech. Computer Science and Engineering · Fourth Semester · Professional Core Laboratory  
+**L–T–P–C:** `0-0-3-1.5`  
+**Prerequisite:** Not specified in the supplied syllabus.
+
+### Practical syllabus topics
+
+1. **R programming fundamentals**
+   - Basics of programming in R
+   - Vectors, lists, matrices, and data frames
+   - Writing functions in R
+   - Associative arrays / hashes
+   - Handling missing data
+2. **Data input and output**
+   - Reading files, including files involving dates
+   - Reading and writing ASCII and binary files
+   - Sending an R data object
+   - Exporting and importing data
+   - Reading `.gz` and `.bz2` files and URLs
+   - Directly reading Microsoft Excel files
+3. **Data visualization**
+   - Plotting graphs
+   - Arranging multiple plots on one screen
+   - Histograms with tails
+   - Plotting two series on one graph
+4. **Probability and distribution analysis**
+   - Tables, joint and marginal distributions
+   - Moving-window standard deviation
+   - Quartile / decile tables and graphs
+   - Distribution of sample mean and sample median
+5. **Estimation, tests, and simulation**
+   - Maximum likelihood estimation (MLE) with a custom likelihood function
+   - Cauchy distribution
+   - Two CDFs and a two-sample Kolmogorov–Smirnov test
+   - Simulation to measure the size and power of a test
+6. **Regression**
+   - Linear regression and ordinary least squares (OLS)
+   - Dummy variables in regression
+   - Least-squares dummy-variable model
+   - Nonlinear regression
+   - Standard tests
+   - Orthogonal polynomials
+
+### Implementation focus
+
+This repository will use **R** for the practical work. Examples will include runnable scripts, explanations of R syntax and functions, plots, statistical output, and interpretation of results.
 
 ## Repository structure
 
@@ -38,7 +78,7 @@ Each practical will have its own folder. The structure below is a starting conve
 ```text
 Lab-01/
   README.md
-  experiment.py
+  experiment.R
   outputs/
   images/
 Lab-02/
